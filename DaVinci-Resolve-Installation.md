@@ -31,10 +31,6 @@
 
 This guide will help you install DaVinci Resolve on various Linux distributions. DaVinci Resolve is a professional video editing software developed by Blackmagic Design.
 
-**Important Notes:** 
-- Fedora 43 has switched from using the standard `zlib` library to `zlib-ng-compat` libraries. This change can cause compatibility issues when installing DaVinci Resolve, but there are workarounds available.
-- Fedora 43 ships with Python 3.14, but DaVinci Resolve requires Python 3.11. Special configuration is needed to make Resolve work on Fedora 43 (see the Fedora 43 Python Configuration section below).
-
 ### What is zlib and why does it matter?
 
 - **zlib** is a software library used for data compression
@@ -66,6 +62,46 @@ Fedora 43 is a cutting-edge Linux distribution. If you're using an AMD graphics 
 **Step 1: Install Required Dependencies**
 
 For Fedora 43, the required packages are slightly different. **Important:** This command requires the `--allowerasing` flag because some packages may conflict with existing packages on your system:
+
+## Deps you could need for AMD
+
+```alsa-lib
+apr
+apr-util
+dbus-libs
+glx-utils
+libglvnd-egl
+libglvnd-glx
+libICE
+librsvg2
+libSM
+libxcrypt-compat
+libXcursor
+libXfixes
+libXi
+libXinerama
+libxkbcommon-x11
+libxkbfile
+libXrandr
+libXtst
+libXxf86vm
+lshw
+mesa-libGLU
+mesa-libOpenCL
+mtdev
+nss
+ocl-icd
+pipewire-alsa
+pulseaudio-libs
+python3-gobject
+switcheroo-control
+xcb-util
+xcb-util-cursor
+xcb-util-image
+xcb-util-keysyms
+xcb-util-renderutil
+xcb-util-wm
+patchelf```
 
 ```bash
 sudo dnf install --allowerasing rocm-opencl-runtime apr apr-util zlib libxcrypt-compat libcurl libcurl-devel mesa-libGLU fuse fuse-libs
