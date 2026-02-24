@@ -65,7 +65,8 @@ For Fedora 43, the required packages are slightly different. **Important:** This
 
 ## Deps you could need for AMD
 
-```alsa-lib
+```
+alsa-lib
 apr
 apr-util
 dbus-libs
@@ -101,7 +102,8 @@ xcb-util-image
 xcb-util-keysyms
 xcb-util-renderutil
 xcb-util-wm
-patchelf```
+patchelf
+```
 
 ```bash
 sudo dnf install --allowerasing rocm-opencl-runtime apr apr-util zlib libxcrypt-compat libcurl libcurl-devel mesa-libGLU fuse fuse-libs
