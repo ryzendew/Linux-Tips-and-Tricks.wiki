@@ -105,7 +105,7 @@ xcb-util-wm
 patchelf
 ```
 
-```bash
+```
 sudo dnf install --allowerasing rocm-opencl-runtime apr apr-util zlib libxcrypt-compat libcurl libcurl-devel mesa-libGLU fuse fuse-libs
 ```
 
