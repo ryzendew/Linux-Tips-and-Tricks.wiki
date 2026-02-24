@@ -62,8 +62,9 @@ Fedora 43 is a cutting-edge Linux distribution. If you're using an AMD graphics 
 
 For Fedora 43, the required packages are slightly different. **Important:** This command requires the `--allowerasing` flag because some packages may conflict with existing packages on your system:
 
-```bash
+
 # Deps you could need for AMD
+```
 alsa-lib
 apr
 apr-util
@@ -101,7 +102,10 @@ xcb-util-keysyms
 xcb-util-renderutil
 xcb-util-wm
 patchelf
+```
+```
 sudo dnf install --allowerasing rocm-opencl-runtime apr apr-util zlib libxcrypt-compat libcurl libcurl-devel mesa-libGLU fuse fuse-libs
+```
 What each part means:
 	•	sudo: Runs the command with administrator privileges
 	•	dnf: The package manager for Fedora (Dandified YUM)
