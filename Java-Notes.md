@@ -6,21 +6,21 @@ This guide covers all essential Java topics in a format perfect for studying and
 ---
 
 ## Table of Contents
-1. Variables and Data Types
-2. Operators
-3. Control Flow
-4. Methods
-5. Arrays
-6. Object-Oriented Programming
-7. Inheritance and Polymorphism
-8. Interfaces and Abstract Classes
-9. Exception Handling
-10. Collections Framework
-11. Generics
-12. Lambda Expressions and Streams
-13. Common Methods Quick Reference
-14. Syntax Rules Summary
-15. Common Errors and Fixes
+1. [Variables and Data Types](#1-variables-and-data-types)
+2. [Operators](#2-operators)
+3. [Control Flow](#3-control-flow)
+4. [Methods](#4-methods)
+5. [Arrays](#5-arrays)
+6. [Object-Oriented Programming](#6-object-oriented-programming)
+7. [Inheritance and Polymorphism](#7-inheritance-and-polymorphism)
+8. [Interfaces and Abstract Classes](#8-interfaces-and-abstract-classes)
+9. [Exception Handling](#9-exception-handling)
+10. [Collections Framework](#10-collections-framework)
+11. [Generics](#11-generics)
+12. [Lambda Expressions and Streams](#12-lambda-expressions-and-streams)
+13. [Common Methods Quick Reference](#13-common-methods-quick-reference)
+14. [Syntax Rules Summary](#14-syntax-rules-summary)
+15. [Common Errors and Fixes](#15-common-errors-and-fixes)
 
 ---
 
