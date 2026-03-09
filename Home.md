@@ -60,6 +60,7 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [Java Intermediate Guide](Java-Intermediate-Guide) - OOP, classes, inheritance, polymorphism
 - [Java Advanced Guide](Java-Advanced-Guide) - Collections, generics, lambdas, streams
 - [Java Complete Reference](Java-Complete-Reference) - Quick reference for all Java features
+- [Java Notes - Exam Prep](Java-Notes) - Study notes for tests and quizzes
 
 ### Installation & Setup
 - [DaVinci Resolve Installation on Linux](DaVinci-Resolve-Installation) - Complete guide for installing DaVinci Resolve on various Linux distributions
