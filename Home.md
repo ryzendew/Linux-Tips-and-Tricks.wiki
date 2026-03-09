@@ -47,6 +47,7 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [JavaScript Storage APIs](JavaScript-Storage-APIs) - localStorage, sessionStorage, IndexedDB, cookies
 - [JavaScript Web APIs](JavaScript-Web-APIs) - Navigator, Geolocation, Workers, Notifications
 - [JavaScript Complete Reference](JavaScript-Complete-Reference) - Quick reference for all JavaScript features
+- [JavaScript Notes - Exam Prep](JavaScript-Notes) - Study notes for tests and quizzes
 
 ### Java Programming
 
