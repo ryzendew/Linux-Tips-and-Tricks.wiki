@@ -48,6 +48,19 @@ This wiki contains helpful guides, tips, and tricks for using Linux. All guides 
 - [JavaScript Web APIs](JavaScript-Web-APIs) - Navigator, Geolocation, Workers, Notifications
 - [JavaScript Complete Reference](JavaScript-Complete-Reference) - Quick reference for all JavaScript features
 
+### Java Programming
+
+**Complete Beginner to Advanced Series:**
+- [Java Beginner Guide - Part 1](Java-Beginner-Guide) - Introduction, variables, data types, operators
+- [Java Beginner Guide - Part 2](Java-Beginner-Part2) - Control flow, loops, conditionals
+- [Java Beginner Guide - Part 3](Java-Beginner-Part3) - Methods, arrays, array operations
+- [Java Syntax Elements](Java-Syntax-Elements) - Keywords, identifiers, operators, punctuation explained
+- [Java Math Guide](Java-Math-Guide) - Math operations, BigInteger, BigDecimal, statistics
+- [Java Regular Expressions](Java-Regular-Expressions) - Pattern matching, validation, text processing
+- [Java Intermediate Guide](Java-Intermediate-Guide) - OOP, classes, inheritance, polymorphism
+- [Java Advanced Guide](Java-Advanced-Guide) - Collections, generics, lambdas, streams
+- [Java Complete Reference](Java-Complete-Reference) - Quick reference for all Java features
+
 ### Installation & Setup
 - [DaVinci Resolve Installation on Linux](DaVinci-Resolve-Installation) - Complete guide for installing DaVinci Resolve on various Linux distributions
 - [Virt-manager Installation Guide](Virt-manager-Arch-Linux) - Step-by-step guide for installing and configuring virt-manager on Linux
